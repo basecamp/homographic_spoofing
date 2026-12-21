@@ -183,7 +183,7 @@ jobs:
           echo "$output"
           if [ "$status" -eq 0 ]; then
             echo "Publish succeeded."
-          elif echo "$output" | grep -qi "repushing of gem versions is not allowed\|already been pushed"; then
+          elif grep -qi "repushing of gem versions is not allowed\|already been pushed" <<<"$output"; then
             echo "Version already published — treating as success for idempotency."
           else
             exit "$status"
