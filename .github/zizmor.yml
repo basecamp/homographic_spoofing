@@ -1,0 +1,6 @@
+rules:
+  dependabot-cooldown:
+    config:
+      # Patch updates wait 2 days and minor updates 3 (see dependabot.yml), so
+      # fixes arrive quickly; zizmor's default minimum is 7 days.
+      days: 2
